@@ -54,7 +54,7 @@ class OnBoardWidget extends StatelessWidget {
             decoration: BoxDecoration(),
             child: Center(
               child: SvgPicture.asset(
-                'images/assets/clipboard.svg.svg',
+                onBoard.icon,
                 width: 64,
                 height: 64,
               ),

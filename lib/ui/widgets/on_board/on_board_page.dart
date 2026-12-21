@@ -19,19 +19,19 @@ class _OnBoardPageState extends State<OnBoardPage> {
     OnBoardModel(
       title: 'Все задачи\nв одном месте',
       desc: 'Записывайте дела, покупки и планы - больше ничего не забудьте',
-      icon: 'images/assets/clipboard.svg.svg',
+      icon: 'images/assets/ic_check.svg',
     ),
     OnBoardModel(
       title: 'Отмечайте выполненное',
       desc:
           'Нажмите на задачу, чтобы открыть подробности, или удалите ее, когда она больше не нужна',
-      icon: 'images/assets/clipboard.svg.svg',
+      icon: 'images/assets/ic_list.svg',
     ),
     OnBoardModel(
       title: 'Начните планировать',
       desc:
           'Добавьте первую задачу кнопкой + и следите, как растет ваш прогресс',
-      icon: 'images/assets/clipboard.svg.svg',
+      icon: 'images/assets/ic_calendar.svg',
     ),
   ];
 
